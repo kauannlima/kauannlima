@@ -1,8 +1,8 @@
 ## Seja bem vindo ao meu Github!!
 
-Desenvolvedor Full Stack com foco em arquitetura e desenvolvimento de sistemas corporativos. Atuo com Java, Spring Boot, Go, Node.js, React e Docker na construção de APIs REST, microsserviços, integrações e soluções orientadas a eventos utilizando Kafka e RabbitMQ. Tenho interesse em arquitetura de software, Clean Architecture, Arquitetura Hexagonal, boas práticas de desenvolvimento e construção de sistemas escaláveis.
+Engenheiro de Software Full Stack com foco em sistemas corporativos, integrações e arquitetura. Trabalho com Java e Spring Boot, Go, Node.js, Vue.js e React na construção de APIs REST, microsserviços e integrações com RabbitMQ, além de autenticação e autorização com Keycloak, OAuth 2.0 e OpenID Connect. Interesse em arquitetura de software, Arquitetura Hexagonal, Clean Architecture e boas práticas de desenvolvimento.
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kauan-de-almeida-lima/)](https://www.linkedin.com/in/kauannlima/)
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kauannlima/)](https://www.linkedin.com/in/kauannlima/)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:kauanalmeidalima1405@gmail.com)](mailto:kauanalmeidalima1405@gmail.com)
 
 ## 🚀 Tecnologias
@@ -19,7 +19,6 @@ Desenvolvedor Full Stack com foco em arquitetura e desenvolvimento de sistemas c
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=flat-square&logo=redis&logoColor=white)
 
-![Kafka](https://img.shields.io/badge/Kafka-%23000000.svg?style=flat-square&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-%23FF6600.svg?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=flat-square&logo=docker&logoColor=white)
 
